@@ -13,7 +13,10 @@ function PolaroidCard({ photo, position, seed, onOpen }) {
   const [loaded, setLoaded] = useState(false);
   const [failed, setFailed] = useState(false);
 
-  if (failed) return null; // never show a broken image
+  if (failed) {
+  console.warn('Failed to load:', photo.src);
+  return null;
+}
 
   const isVideo = photo.type === 'video';
   const hasCaption = Boolean(photo.caption);

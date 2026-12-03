@@ -1,14 +1,3 @@
-// ─────────────────────────────────────────────────────────────
-// EDIT ONLY THIS LIST.
-// 1. Copy a photo or video into public/memories/<month>/
-// 2. Add it to that month below. Three ways to write an entry:
-//
-//      'photo.jpeg',                                   plain photo, no caption
-//      { file: 'photo.jpeg', caption: 'Our first coffee date' },
-//      { file: 'clip.mp4',  caption: 'You laughing at me' },   video (.mp4 .webm .mov)
-//
-// Order here = order on the page and in the lightbox. Remove an entry to remove it.
-// ─────────────────────────────────────────────────────────────
 const files = {
   june: [
     { file: '1.jpeg', caption: 'Where our story begins' },
@@ -96,11 +85,17 @@ const files = {
     { file: '223.jpeg', caption: 'Kept this one close to my heart' },
     { file: '224.jpeg', caption: 'She Being.. She ' },
   ],
+  december : [
+    { file: '1002.jpeg', caption: 'December begins with you' },
+    { file: 'video_1004.mp4', caption: 'Winter moments, warm hearts' },
+    { file: 'both.jpeg', caption: 'Ending the year the way it started: together' },
+    { file: '1001.jpeg', caption: 'Thank you for every day of this year' },
+  ],
 };
 
 // ───────────── nothing below needs editing ─────────────
 const BASE = import.meta.env.BASE_URL;
-const order = ['june', 'july', 'august', 'september', 'october', 'november'];
+const order = ['june', 'july', 'august', 'september', 'october', 'november', 'december'];
 const VIDEO = /\.(mp4|webm|mov|m4v)$/i;
 
 let counter = 0;
