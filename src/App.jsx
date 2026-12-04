@@ -7,6 +7,7 @@ import MonthSection from './components/MonthSection';
 import Lightbox from './components/Lightbox';
 import Closing from './components/Closing';
 import PhotoLoop from './components/PhotoLoop'
+import FloatingHearts from './components/FloatingHearts'
 
 export default function App() {
   const reduce = useReducedMotion();
@@ -21,7 +22,10 @@ export default function App() {
   const close = useCallback(() => setOpenIndex(null), []);
 
   return (
-    <>
+  <>
+    <FloatingHearts />
+
+    <div className="relative z-10">
       <Hero photos={heroPhotos} onExplore={() => scrollToId('gallery')} />
 
       <main id="gallery">
@@ -31,16 +35,17 @@ export default function App() {
             <MonthSection key={month.id} month={month} monthIndex={i} onOpen={setOpenIndex} />
           ))}
         </div>
-          <PhotoLoop photos={allPhotos} onOpen={setOpenIndex} />
+        <PhotoLoop photos={allPhotos} onOpen={setOpenIndex} />
       </main>
 
       <Closing photos={closingPhotos} onTop={toTop} />
+    </div>
 
-      <AnimatePresence>
-        {openIndex !== null && (
-          <Lightbox key="lightbox" photos={allPhotos} index={openIndex} onClose={close} onNavigate={setOpenIndex} />
-        )}
-      </AnimatePresence>
-    </>
-  );
+    <AnimatePresence>
+      {openIndex !== null && (
+        <Lightbox key="lightbox" photos={allPhotos} index={openIndex} onClose={close} onNavigate={setOpenIndex} />
+      )}
+    </AnimatePresence>
+  </>
+);
 }

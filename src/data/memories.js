@@ -90,6 +90,10 @@ const files = {
     { file: 'video_1004.mp4', caption: 'Winter moments, warm hearts' },
     { file: 'both.jpeg', caption: 'Ending the year the way it started: together' },
     { file: '1001.jpeg', caption: 'Thank you for every day of this year' },
+    { file: '1221.jpeg', caption: 'My favorite moment, my favorite person 💕' },
+    { file: '1222.jpeg', caption: 'Every day with you feels like a gift' },
+    { file: 'crazy.mp4', caption: 'Crazy about you, always and forever' },
+    { file: 'funny.mp4', caption: 'You make me laugh like nobody else can' },
   ],
 };
 
